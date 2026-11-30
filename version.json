@@ -1,0 +1,22 @@
+{
+    "versionName":  "1.0.4",
+    "build":  5,
+    "minBuild":  0,
+    "date":  "2026-11-30",
+    "notes":  "• شعار Golden Clinic الجديد وألوانه في التطبيق وأيقونته.",
+    "apk":  {
+                "file":  "GoldenBookingAdder_5.apk",
+                "size":  53705065,
+                "sha256":  "dd0e47c2e8c1f78353fb16824eb5086832c2ed61b3376d1d3017abb6b635997b"
+            },
+    "apk64":  {
+                  "file":  "GoldenBookingAdder_5.apk",
+                  "size":  53705065,
+                  "sha256":  "dd0e47c2e8c1f78353fb16824eb5086832c2ed61b3376d1d3017abb6b635997b"
+              },
+    "apk32":  {
+                  "file":  "GoldenBookingAdder_5.apk",
+                  "size":  53705065,
+                  "sha256":  "dd0e47c2e8c1f78353fb16824eb5086832c2ed61b3376d1d3017abb6b635997b"
+              }
+}
