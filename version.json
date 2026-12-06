@@ -1,0 +1,22 @@
+{
+    "versionName":  "1.0.5",
+    "build":  6,
+    "minBuild":  0,
+    "date":  "2026-12-06",
+    "notes":  "• شاشة تسجيل الدخول تعرض الآن «رمز العيادة»",
+    "apk":  {
+                "file":  "GoldenBookingAdder_6.apk",
+                "size":  53705066,
+                "sha256":  "faf165703c62271cd9d14ae616cc43332837c7a7313b02039090cbca08453fc9"
+            },
+    "apk64":  {
+                  "file":  "GoldenBookingAdder_6.apk",
+                  "size":  53705066,
+                  "sha256":  "faf165703c62271cd9d14ae616cc43332837c7a7313b02039090cbca08453fc9"
+              },
+    "apk32":  {
+                  "file":  "GoldenBookingAdder_6.apk",
+                  "size":  53705066,
+                  "sha256":  "faf165703c62271cd9d14ae616cc43332837c7a7313b02039090cbca08453fc9"
+              }
+}
